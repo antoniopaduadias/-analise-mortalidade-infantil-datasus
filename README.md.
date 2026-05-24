@@ -1,0 +1,35 @@
+# Análise Histórica de Mortalidade Infantil no Brasil (1996 - 2023) 📊👶
+
+Este repositório contém o projeto de análise estatística sobre a evolução e distribuição da mortalidade infantil no território brasileiro ao longo de uma série histórica de 27 anos, utilizando os microdados oficiais do governo federal.
+
+---
+
+## 🎯 Objetivo do Projeto
+Identificar os percentuais de queda na mortalidade, analisar os impactos das políticas públicas de saúde e mapear a concentração volumétrica de óbitos por regiões no ano de 2023, fornecendo embasamento para tomadas de decisão alinhadas aos ODS (Objetivos de Desenvolvimento Sustentável) da ONU.
+
+---
+
+## 🛠️ Tecnologias e Fontes Utilizadas
+* **Linguagem Principal**: Python 🐍
+* **Manipulação de Dados**: Pandas
+* **Visualização Estatística**: Matplotlib & Seaborn
+* **Fontes de Dados**: DATASUS, TABNET e Sistema de Informações sobre Mortalidade (SIM)
+
+---
+
+## 📂 Estrutura Proposta para o Repositório
+* `data/` - Matrizes e planilhas tratadas extraídas do TABNET.
+* `notebooks/` - Arquivos Jupyter Notebook contendo os códigos de limpeza (Data Cleaning) e plotagem.
+* `reports/` - Gráficos de evolução temporal e distribuição em formato de imagem.
+
+---
+
+## 📈 Principais Descobertas & Resultados
+* **Histórico**: Mapeamento do Nordeste brasileiro como líder na redução de óbitos, alcançando uma marca expressiva de **-78,95%** de redução na série histórica avaliada.
+* **Cenário Recente (2023)**: Identificação da concentração do volume de óbitos por região geográfica, com o Sudeste representando **37,8%** do total de registros nacionais no último ano consolidado.
+
+---
+
+## ✉️ Contato
+Desenvolvido por **Antonio de Padua**  
+👉 Conecte-se comigo no [LinkedIn](https://linkedin.com) ou envie um e-mail para [antoniopadua.gov@gmail.com](mailto:antoniopadua.gov@gmail.com).
